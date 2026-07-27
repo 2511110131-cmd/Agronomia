@@ -1,0 +1,6 @@
+{
+  "name": "AgroLink Perú IA",
+  "description": "Plataforma digital inteligente para comercialización agrícola, logística y asistente IA en el Perú.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
